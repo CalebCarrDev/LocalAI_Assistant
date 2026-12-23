@@ -1,0 +1,27 @@
+# Core AI and API dependencies
+ollama>=0.1.0
+
+# Gmail API
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.100.0
+
+# Web scraping and search
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional: System tray icon for background mode
+pystray>=0.19.5
+Pillow>=10.0.0
+
+# Voice input and output
+faster-whisper>=1.0.0
+pyttsx3>=2.90
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Optional: Discord bot interface (python discord_bot.py)
+discord.py>=2.3.0
+
+# Optional: Twilio voice webhook (phone_webhook.py)
+flask>=3.0.0
+twilio>=9.0.0
